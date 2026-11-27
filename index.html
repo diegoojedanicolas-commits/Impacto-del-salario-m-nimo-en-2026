@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Salario mínimo: dos miradas</title>
+<style>
+:root{--bg:#fff;--ink:#111;--muted:#6b6b6b;--line:#ececec;--red:#d0021b;--amb:#f5b800;color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:34px 22px 48px}
+button{font:inherit;color:inherit;cursor:pointer}
+h1{border-top:4px solid var(--red);padding-top:22px;font:700 30px/1.15 Georgia,"Times New Roman",serif;margin:0 0 8px}
+h2{font:400 21px/1.2 Georgia,serif;margin:26px 0 10px}
+.sub{color:var(--muted);margin:0 0 16px;font-size:15px;max-width:58ch}
+svg{display:block;width:100%;height:auto}
+.hero{display:grid;grid-template-columns:minmax(200px,340px) 1fr;gap:22px;align-items:center}
+.fk{transform-box:fill-box;transform-origin:50% 100%;animation:fk .7s ease-in-out infinite alternate}@keyframes fk{to{transform:scale(.9,1.1)}}
+#fl{transition:transform .4s cubic-bezier(.3,1.4,.5,1)}#hl,#gw,#sc{transition:opacity .5s}
+.sm{transform-box:fill-box;transform-origin:center;animation:sm 2.4s ease-out infinite}.sm:nth-child(2){animation-delay:-.8s}.sm:nth-child(3){animation-delay:-1.6s}
+@keyframes sm{from{opacity:.6;transform:translateY(0) scale(.6)}to{opacity:0;transform:translateY(-34px) scale(1.6)}}
+.lab{font:400 26px/1.15 Georgia,serif;margin:0 0 4px;min-height:60px}.lab small{display:block;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.rg{width:100%;accent-color:var(--red);margin:10px 0 2px}.rr{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.tx{font-size:14px;color:#333;margin:10px 0 0;min-height:66px}
+.pill{background:#fff;border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:13px}.pill[aria-pressed=true]{background:var(--ink);color:#fff}
+.grp{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.col{border-top:4px solid var(--ink);padding-top:10px}.col.c{border-top-color:var(--red)}
+.hd{display:flex;gap:10px;align-items:center;margin-bottom:6px}.hd svg{width:42px;flex:none;animation:bob 3s ease-in-out infinite}.col.g .hd svg{animation-delay:-1.5s}
+@keyframes bob{50%{transform:translateY(-3px)}}
+.hd h3{font:400 20px/1.1 Georgia,serif;margin:0}.hd small{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.pt{padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;animation:rise .45s both}.pt b{display:block;font-size:14px}.pt span{display:block;color:#444;font-size:13px;line-height:1.45}.pt em{font-style:normal;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0;max-width:62ch}
+.co{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ch{border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px;line-height:1.4;position:relative;animation:rise .5s both}.ch:before{content:"";position:absolute;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--red) 50%,var(--ink) 50%);width:0;animation:ln 1s .3s forwards}
+@keyframes ln{to{width:100%}}.ch b{display:block;font:400 16px/1.25 Georgia,serif;margin-bottom:4px}
+.src{margin-top:30px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+@media (max-width:620px){.hero,.cols,.co{grid-template-columns:1fr}.hero svg{max-width:340px;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){.fk,.sm,.hd svg,.pt,.ch,.ch:before{animation:none!important}.ch:before{width:100%}#fl,#hl,#gw,#sc{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Salario mínimo: dos miradas</h1>
+  <p class="sub">Qué piden las centrales obreras y qué plantean los gremios ante la negociación del salario de 2027.</p>
+  <div class="hero">
+    <svg viewBox="0 0 360 150" role="img" aria-label="Un santo y una vela: con poca llama no lo alumbra, con demasiada lo quema">
+      <defs><radialGradient id="g"><stop offset="0" stop-color="#f5b800" stop-opacity=".55"/><stop offset="1" stop-color="#f5b800" stop-opacity="0"/></radialGradient></defs>
+      <circle id="gw" cx="130" cy="52" r="58" fill="url(#g)" opacity="1"/>
+      <circle id="hl" cx="130" cy="52" r="21" fill="none" stroke="#f5b800" stroke-width="3.5" opacity="1"/>
+      <circle cx="130" cy="52" r="12" fill="#ececec" stroke="#111" stroke-width="2"/>
+      <path d="M114 66Q130 60 146 66L162 126H98Z" fill="#111"/><path d="M122 80Q130 94 138 80" fill="none" stroke="#fff" stroke-width="1.6"/>
+      <g id="sc" opacity="0"><ellipse cx="146" cy="96" rx="9" ry="5" fill="#000" opacity=".55"/><ellipse cx="142" cy="112" rx="12" ry="6" fill="#000" opacity=".6"/><ellipse cx="136" cy="70" rx="6" ry="3" fill="#000" opacity=".5"/><g><circle class="sm" cx="168" cy="96" r="6" fill="#999"/><circle class="sm" cx="176" cy="96" r="6" fill="#999"/><circle class="sm" cx="172" cy="96" r="6" fill="#999"/></g></g>
+      <rect x="86" y="126" width="88" height="10" fill="#d4d4d4" stroke="#111" stroke-width="1.5"/>
+      <rect x="232" y="92" width="18" height="36" fill="#fff" stroke="#111" stroke-width="2"/><rect x="222" y="128" width="38" height="6" fill="#111"/><path d="M241 92V86" stroke="#111" stroke-width="2"/>
+      <g id="fl" style="transform:translate(241px,86px) scale(1)"><path class="fk" d="M0 0C-8-8-6-20 0-34C6-20 8-8 0 0Z" fill="#f5b800"/><path d="M0 0C-4-4-3-10 0-16C3-10 4-4 0 0Z" fill="#d0021b"/></g>
+      <line x1="30" x2="330" y1="136" y2="136" stroke="#111" stroke-width="2"/>
+    </svg>
+    <div><div class="lab" id="lb"></div><input class="rg" id="rg" type="range" min="0" max="100" value="50" aria-label="Intensidad del aumento del salario mínimo (ilustrativo)"><div class="rr"><span>Muy bajo</span><span>Aumento (ilustrativo)</span><span>Muy alto</span></div><p class="tx" id="tx"></p></div>
+  </div>
+  <h2>¿Qué dicen unos y otros?</h2>
+  <div class="grp" id="tp"></div>
+  <div class="cols" id="cl"></div>
+  <p class="note" id="nt"></p>
+  <h2>Dónde coinciden</h2>
+  <div class="co">
+    <div class="ch"><b>El aumento mejoró los ingresos</b>Lo reconocen la CGT y Acopi, aunque lo valoran distinto.</div>
+    <div class="ch" style="animation-delay:.1s"><b>El mínimo vital es importante</b>Para las centrales y para Acopi; la ANDI lo ve como un concepto de la OIT.</div>
+    <div class="ch" style="animation-delay:.2s"><b>La inflación sigue siendo un reto</b>La CGT y Acopi coinciden en que en 2026 persiste.</div>
+  </div>
+  <div class="src">Fuentes: declaraciones de la CGT (Percy Oyola), la CUT (Nelson Alarcón), la ANDI (Luz Stella Murgas) y Acopi (María Elena Ospina); cifras del DANE, el Banco de la República y la OIT, según las citan. La ilustración de la vela es una metáfora y no implica cifras.</div>
+</div>
+<script>
+(function(){
+var $=id=>document.getElementById(id);
+var S={th:0};
+var ST=[["Ni tan poco que no lo alumbre","Muy bajo","Un aumento demasiado bajo reduce el poder adquisitivo de los trabajadores y afecta las ventas de las empresas, lo que termina enfriando la economía."],["El punto de equilibrio","Equilibrado","El incremento debe responder a variables técnicas: la inflación, la productividad y el crecimiento de la economía, con cifras del DANE."],["Ni tanto que queme al santo","Muy alto","Un aumento desproporcionado puede presionar los precios y elevar los costos laborales, sobre todo de micro, pequeñas y medianas empresas, con riesgo de recortes e informalidad."]];
+function flame(){
+  var v=+$("rg").value,k=v<30?0:v>70?2:1,f=.35+v/100*1.9;
+  $("fl").style.transform="translate(241px,86px) scale("+f.toFixed(2)+")";
+  $("hl").style.opacity=k===0?.12:k===1?1:.45;$("gw").style.opacity=k===1?1:0;$("sc").style.opacity=k===2?1:0;
+  $("lb").innerHTML="<small>"+ST[k][1]+"</small>"+ST[k][0];$("tx").textContent=ST[k][2];
+}
+var TH=[["Balance de 2026",
+ [["Dinamizó la demanda","CGT · Percy Oyola","El salario de COP 2.000.000 (con auxilio de transporte) impulsó el consumo: las ventas del comercio minorista crecieron 10,9 % entre enero y agosto."],["Sin las turbulencias anunciadas","CGT","El desempleo se mantuvo en un solo dígito: 9,4 % en agosto y 8 % en septiembre."]],
+ [["Mejoró ingresos, subió costos","Acopi · María Elena Ospina","Fortaleció el poder adquisitivo, pero elevó los costos laborales de micro y pequeñas empresas, que tienen menores márgenes."],["Hay que analizar con prudencia","Acopi","En octubre la inflación fue de 6,30 % y el PIB creció apenas 0,5 % en el tercer trimestre."]],""],
+ ["Inflación",
+ [["No es culpa del mínimo","CGT","Pesaron El Niño, el terremoto del 10 de agosto y el petróleo."],["Desindexar","CGT","Tarifas, multas y precios regulados atados al mínimo; según analistas, cerca del 60 % de la inflación."],["Tasas de interés altas","CUT · Nelson Alarcón","Piden al Banco de la República bajarlas; el Emisor no ha accedido."]],
+ [["Principal motor, según el Banco","ANDI · Luz Stella Murgas","Los informes de política monetaria señalan el aumento del mínimo y las presiones fiscales como los principales motores de la inflación del año."],["Cada vez más, El Niño","ANDI","El fenómeno gana participación en la inflación reciente."]],"El propio texto anota que culpar a las tasas de interés es un argumento ampliamente debatido entre académicos."],
+ ["Para 2027",
+ [["Salario mínimo vital","CGT y CUT","Un ingreso que cubra vivienda, alimentación, educación, vestido y entretenimiento. Dicen que tiene base constitucional."],["La cifra de la OIT","Referencia citada","Cerca de COP 3 millones por hogar de cuatro; con 1,5 asalariados, unos COP 2 millones por trabajador."]],
+ [["Lo que dice la ley","ANDI","Productividad, IPC y PIB (Ley 278 de 1996), con cifras del DANE, el Banco de la República y Hacienda. Para la ANDI, el mínimo vital es un concepto de la OIT, no de la jurisprudencia nacional."],["Ni salario digno contra empresas","Acopi","Mejorar ingresos sobre bases sostenibles, sin poner en riesgo la contratación formal."]],""]];
+function person(c,t){return'<svg viewBox="0 0 42 52" aria-hidden="true"><circle cx="21" cy="14" r="8" fill="#e4e4e4" stroke="#111" stroke-width="1.5"/><path d="M5 50c0-12 7-20 16-20s16 8 16 20z" fill="'+c+'"/>'+t+"</svg>"}
+function cols(){
+  var t=TH[S.th];
+  var mk=(cls,name,sub,ic,pts)=>'<div class="col '+cls+'"><div class="hd">'+ic+"<div><h3>"+name+"</h3><small>"+sub+"</small></div></div>"+pts.map((p,i)=>'<div class="pt" style="animation-delay:'+i*.08+'s"><em>'+p[1]+"</em><b>"+p[0]+"</b><span>"+p[2]+"</span></div>").join("")+"</div>";
+  $("cl").innerHTML=mk("c","Centrales obreras","CGT y CUT",person("#d0021b",'<path d="M21 30l-4 8h8z" fill="#fff"/>'),t[1])+mk("g","Gremios","ANDI y Acopi",person("#111",'<path d="M19 30h4l2 7-4 5-4-5z" fill="#fff"/>'),t[2]);
+  $("nt").textContent=t[3];
+  $("tp").innerHTML=TH.map((x,i)=>'<button class="pill" data-t="'+i+'" aria-pressed="'+(S.th===i)+'">'+x[0]+"</button>").join("");
+}
+document.addEventListener("click",e=>{var b=e.target.closest("[data-t]");if(b){S.th=+b.dataset.t;cols()}});
+$("rg").oninput=flame;flame();cols();
+})();
+</script>
+</body>
+</html>
