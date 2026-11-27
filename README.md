@@ -1,0 +1,1 @@
+# Impacto-del-salario-m-nimo-en-2026
